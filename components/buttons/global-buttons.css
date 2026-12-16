@@ -23,7 +23,7 @@ button:active {
   display: inline-block;
   padding: var(--space-sm) var(--space-lg);
   font-weight: var(--font-bold);
-  border-radius: var(--radius-sm);
+  border-radius: var(--radius-lg);
   cursor: pointer;
   transition: background var(--transition-slow);
   color: var(--on-primary);
